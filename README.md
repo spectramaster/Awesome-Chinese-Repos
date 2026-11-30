@@ -43,16 +43,16 @@ Yet many of these projects remain invisible to international developers because 
 
 **AI**
 - [AI & Machine Learning](#-ai--machine-learning) *(42)*
-- [AI Applications & Chatbots](#-ai-applications--chatbots) *(18)*
+- [AI Applications & Chatbots](#-ai-applications--chatbots) *(19)*
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(25)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(26)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(6)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(8)*
 
 **Platforms**
-- [Mobile Development](#-mobile-development) *(7)*
+- [Mobile Development](#-mobile-development) *(8)*
 - [Data & Database](#-data--database) *(6)*
 - [Security Tools](#-security-tools) *(5)*
 - [Content Management & Blogging](#-content-management--blogging) *(5)*
@@ -164,6 +164,7 @@ _Ready-to-deploy AI application platforms and chat interfaces built by Chinese t
 - [koishijs/koishi](https://github.com/koishijs/koishi) - Extensible cross-platform chatbot framework with a web console, hot-reloading plugin development, and a marketplace of 3,000+ community plugins — connects bots to QQ, Discord, Telegram, and Feishu from one codebase. `TypeScript` ![Stars](https://img.shields.io/github/stars/koishijs/koishi?style=flat-square)
 - [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) - Open-source AI content workbench for social media creators — trend discovery, script/visual/video generation, and direct publishing across Xiaohongshu, Douyin, Bilibili, Zhihu, and WeChat, with persistent creator profiles. From Zhejiang University and Peking University research labs. `Python` ![Stars](https://img.shields.io/github/stars/ZJU-REAL/Easel?style=flat-square)
 - [wquguru/cicada](https://github.com/wquguru/cicada) - Live bilingual subtitles, simultaneous interpreting, and AI-structured meeting notes for any call or stream (Tencent Meeting, Feishu, DingTalk, Zoom, Teams, YouTube, and more) on Mac, Windows, Linux, and Android — with on-device speech recognition on Apple silicon. `Swift` `EN` ![Stars](https://img.shields.io/github/stars/wquguru/cicada?style=flat-square)
+- [Edwardxlai/easyread](https://github.com/Edwardxlai/easyread) - Desktop app for reading research papers at a comfortable pace — drop in a PDF or arXiv ID and read as the first passage translates, with side-by-side original/translation view, inline highlights and notes, and an "ask the library" AI search over everything you've read. `Python` ![Stars](https://img.shields.io/github/stars/Edwardxlai/easyread?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -215,6 +216,7 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) - CLI from Tencent that syncs a team's AI coding-agent assets — skills, rules, MCP servers, and shared knowledge — through a plain git repo, so each teammate gets the full shared setup after a one-time install. `Tencent` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/Tencent/teamai-cli?style=flat-square)
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - Desktop toolbox bundling 75 local tools across PDF, image, audio/video, text, and AI processing in 12 categories, with a companion web app and a CLI/MCP interface. `JavaScript` ![Stars](https://img.shields.io/github/stars/ZihangDong/toolknit-desktop?style=flat-square)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - Cross-platform Chinese input method (Pinyin and Shuangpin layouts) built on a single shared Rust engine across Android, iOS, macOS, Linux, Windows, and HarmonyOS. `Rust` ![Stars](https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square)
+- [LingCore/WinShun](https://github.com/LingCore/WinShun) - Free, open-source Windows search launcher — double-press Ctrl to search files by pinyin, full-text search inside Word/Excel/PDF, clipboard history, and an extensible plugin system with a built-in AI/MCP assistant; an Everything/Listary alternative. `C++` ![Stars](https://img.shields.io/github/stars/LingCore/WinShun?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -259,6 +261,7 @@ _Android components and mobile development tools._
 - [alibaba/ARouter](https://github.com/alibaba/ARouter) - Routing framework for Android app componentization — annotation-based navigation between modules with support for dependency injection and interceptors. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/ARouter?style=flat-square)
 - [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) - Debloating toolkit for Chinese Android ROMs (MIUI, EMUI, and others) — disables system ads, hot-search feeds, and marketing push notifications without root, fully reversible, with one-click AI-agent execution support. `Python` ![Stars](https://img.shields.io/github/stars/rddmwmddr/android-ad-cleaner?style=flat-square)
 - [alibaba/flutter_boost](https://github.com/alibaba/flutter_boost) - Flutter plugin for hybrid integration — lets existing native Android/iOS apps embed Flutter pages incrementally instead of a full rewrite. `Alibaba` `Dart` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/flutter_boost?style=flat-square)
+- [ybblab/Jiumi](https://github.com/ybblab/Jiumi) - No-root Android app that shows what other apps actually do in the foreground and background — permission access, network activity, and 30-day usage timelines — so you can decide to keep, restrict, or remove them. Under 4MB, with READMEs in 10 languages. `Kotlin` ![Stars](https://img.shields.io/github/stars/ybblab/Jiumi?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
