@@ -54,7 +54,7 @@ Yet many of these projects remain invisible to international developers because 
 **Platforms**
 - [Mobile Development](#-mobile-development) *(8)*
 - [Data & Database](#-data--database) *(6)*
-- [Security Tools](#-security-tools) *(5)*
+- [Security Tools](#-security-tools) *(8)*
 - [Content Management & Blogging](#-content-management--blogging) *(5)*
 - [DevOps & Monitoring](#-devops--monitoring) *(6)*
 - [Payments & Messaging Infra](#-payments--messaging-infra) *(7)*
@@ -284,7 +284,10 @@ _Penetration testing and web application security tools._
 
 - [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - Open-source Privileged Access Management (PAM) platform giving DevOps and IT teams a unified, secure bastion-host gateway for accessing SSH, RDP, Kubernetes, databases, and more, now with AI-powered capabilities. `FIT2CLOUD` `Python` `EN` ![Stars](https://img.shields.io/github/stars/jumpserver/jumpserver?style=flat-square)
 - [chaitin/SafeLine](https://github.com/chaitin/SafeLine) - Self-hosted Web Application Firewall (WAF) powered by intelligent semantic analysis — simple to deploy, effective against web attacks. `Chaitin` `Go` `EN` ![Stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=flat-square)
+- [vulhub/vulhub](https://github.com/vulhub/vulhub) - Huge, community-maintained collection of pre-built vulnerable environments defined as Docker Compose files — spin up a real, exploitable CVE in one command for security research, CTF practice, or training, no manual setup required. `Dockerfile` `EN` ![Stars](https://img.shields.io/github/stars/vulhub/vulhub?style=flat-square)
 - [shadow1ng/fscan](https://github.com/shadow1ng/fscan) - All-in-one intranet scanning tool — one-click automated vulnerability scanning for penetration testing. `Go` ![Stars](https://img.shields.io/github/stars/shadow1ng/fscan?style=flat-square)
+- [chaitin/xray](https://github.com/chaitin/xray) - Feature-rich security assessment tool from Chaitin Tech — passive and active web vulnerability scanning (XSS, SQLi, and more) driven by a customizable PoC/YAML rule engine. `Chaitin` `Go` ![Stars](https://img.shields.io/github/stars/chaitin/xray?style=flat-square)
+- [shmilylty/OneForAll](https://github.com/shmilylty/OneForAll) - Powerful subdomain enumeration tool combining certificate transparency, DNS datasets, search engines, and brute-forcing — a staple recon tool for bug bounty and penetration testing. `Python` ![Stars](https://img.shields.io/github/stars/shmilylty/OneForAll?style=flat-square)
 - [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit) - AI-powered multi-agent platform for automated code vulnerability discovery — autonomous static analysis plus sandboxed PoC validation, with one-click setup and local LLM (Ollama) support. `Python` `EN` ![Stars](https://img.shields.io/github/stars/lintsinghua/DeepAudit?style=flat-square)
 - [Netw0rkNoob/VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) - AI agent-driven penetration testing CLI — takes a natural-language goal and autonomously runs recon, vulnerability discovery, exploitation/PoC validation, and report generation via an LLM + MCP toolchain, for authorized pentesting, CTF, and red-team use. `Python` ![Stars](https://img.shields.io/github/stars/Netw0rkNoob/VulnClaw?style=flat-square)
 
