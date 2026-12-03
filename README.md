@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/github/stars/spectramaster/Awesome-Chinese-Repos?style=flat-square&label=Stars" alt="Stars">
     <img src="https://img.shields.io/github/last-commit/spectramaster/Awesome-Chinese-Repos?style=flat-square&label=Last%20Update" alt="Last Commit">
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"></a>
-    <img src="https://img.shields.io/badge/projects-190%2B-blue?style=flat-square" alt="Projects">
+    <img src="https://img.shields.io/badge/projects-200%2B-blue?style=flat-square" alt="Projects">
     <img src="https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square" alt="License">
   </p>
   <p>
@@ -42,7 +42,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(24)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(42)*
+- [AI & Machine Learning](#-ai--machine-learning) *(45)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(19)*
 
 **Systems & Frameworks**
@@ -139,6 +139,9 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) - Native desktop app (Mac/Windows/Linux) that lets any MCP-capable AI agent operate a real iPhone or Android phone, with human-in-the-loop approval for risky actions, off-limits banking/password apps, and full session recordings. By the creator of RSSHub. `Go` `EN` ![Stars](https://img.shields.io/github/stars/DIYgod/pinky?style=flat-square)
 - [Mininglamp-AI/Mano-P](https://github.com/Mininglamp-AI/Mano-P) - Open-source GUI-VLA agent for on-device desktop automation — ranks #1 on the specialized OSWorld benchmark (58.2%) and runs entirely locally on Apple M4 hardware, with no data leaving the device. `Mininglamp AI` `EN` ![Stars](https://img.shields.io/github/stars/Mininglamp-AI/Mano-P?style=flat-square)
 - [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) - Go framework for building production AI agent systems, built on Tencent's tRPC ecosystem — LLM agents, graph workflows, tool calling, session/memory state, and knowledge retrieval, with A2A, AG-UI, and MCP integration plus OpenTelemetry observability. `Tencent` `Go` `EN` ![Stars](https://img.shields.io/github/stars/trpc-group/trpc-agent-go?style=flat-square)
+- [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) - Toolkit for compressing, quantizing, and serving LLMs from Shanghai AI Lab — TurboMind and PyTorch inference backends with persistent batching, blocked KV cache, and quantization, supporting InternLM, Llama, Qwen, and other mainstream model families. `Shanghai AI Lab` `Python` `EN` ![Stars](https://img.shields.io/github/stars/InternLM/lmdeploy?style=flat-square)
+- [MiniMax-AI/MiniMax-M2](https://github.com/MiniMax-AI/MiniMax-M2) - MiniMax's open-weight Mixture-of-Experts model built specifically for agentic coding and tool-use workflows, tuned for fast, low-cost multi-step agent loops. `MiniMax` `EN` ![Stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-M2?style=flat-square)
+- [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - StepFun's end-to-end audio-native multimodal LLM, unifying speech recognition, paralinguistic/emotion understanding, and expressive speech generation for real-time voice conversation in one model. `StepFun` `Python` `EN` ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
