@@ -49,11 +49,11 @@ Yet many of these projects remain invisible to international developers because 
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
 - [Developer Tools & Libraries](#-developer-tools--libraries) *(26)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(6)*
-- [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(8)*
+- [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(10)*
 
 **Platforms**
 - [Mobile Development](#-mobile-development) *(8)*
-- [Data & Database](#-data--database) *(6)*
+- [Data & Database](#-data--database) *(7)*
 - [Security Tools](#-security-tools) *(8)*
 - [Content Management & Blogging](#-content-management--blogging) *(5)*
 - [DevOps & Monitoring](#-devops--monitoring) *(6)*
@@ -242,7 +242,10 @@ _Networking tools, API frameworks, and infrastructure middleware._
 
 _Related: [Developer Tools & Libraries](#-developer-tools--libraries)_
 
+- [apolloconfig/apollo](https://github.com/apolloconfig/apollo) - Reliable, centralized configuration management system for microservices, built at Ctrip — real-time config push, multi-environment/multi-cluster support, and permission/audit controls. `Ctrip` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apolloconfig/apollo?style=flat-square)
+- [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) - Lightweight distributed task-scheduling framework with a web console for job management, sharding, failover, and execution logs — one of the most widely deployed schedulers in Chinese backend stacks. `Java` `EN` ![Stars](https://img.shields.io/github/stars/xuxueli/xxl-job?style=flat-square)
 - [fatedier/frp](https://github.com/fatedier/frp) - Fast reverse proxy — expose local servers behind NAT/firewall to the internet. Supports TCP, UDP, HTTP, HTTPS with dashboard. `Go` `EN` ![Stars](https://img.shields.io/github/stars/fatedier/frp?style=flat-square)
+- [apache/rocketmq](https://github.com/apache/rocketmq) - Cloud-native distributed messaging and streaming platform for event-driven applications — originally built at Alibaba for Double 11-scale traffic, now a top-level Apache Software Foundation project. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/rocketmq?style=flat-square)
 - [apache/dubbo](https://github.com/apache/dubbo) - High-performance RPC and microservices framework originally built at Alibaba, now a top-level Apache project supporting service governance across multiple languages. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/dubbo?style=flat-square)
 - [zeromicro/go-zero](https://github.com/zeromicro/go-zero) - Cloud-native Go microservices framework with built-in resilience design (rate limiting, circuit breaking, adaptive load shedding) and a `goctl` CLI that generates API/RPC boilerplate from schema files. `Go` `EN` ![Stars](https://img.shields.io/github/stars/zeromicro/go-zero?style=flat-square)
 - [go-kratos/kratos](https://github.com/go-kratos/kratos) - Go microservices framework originating from Bilibili's internal service infrastructure — modular design covering HTTP/gRPC transport, config, service discovery, and observability for cloud-native apps. `Bilibili` `Go` `EN` ![Stars](https://img.shields.io/github/stars/go-kratos/kratos?style=flat-square)
@@ -274,6 +277,7 @@ _Distributed databases and data infrastructure — where Chinese engineering shi
 
 - [milvus-io/milvus](https://github.com/milvus-io/milvus) - Purpose-built vector database for AI applications — similarity search on billion-scale vectors for RAG, recommendation, and image search. `Zilliz` `Go` `EN` ![Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=flat-square)
 - [pingcap/tidb](https://github.com/pingcap/tidb) - Distributed SQL database with horizontal scalability, MySQL compatibility, and strong consistency. Handles hybrid OLTP & OLAP workloads, with native vector search for agentic use cases. `PingCAP` `Go` `EN` ![Stars](https://img.shields.io/github/stars/pingcap/tidb?style=flat-square)
+- [tikv/tikv](https://github.com/tikv/tikv) - Distributed, transactional key-value database built in Rust — the CNCF-graduated storage engine originally created by PingCAP to power TiDB, usable standalone for custom distributed systems. `PingCAP` `Rust` `EN` ![Stars](https://img.shields.io/github/stars/tikv/tikv?style=flat-square)
 - [taosdata/TDengine](https://github.com/taosdata/TDengine) - High-performance, SQL-compatible time-series database purpose-built for IoT and Industrial IoT workloads, with built-in stream processing, caching, and data subscription. `TDengine` `C` `EN` ![Stars](https://img.shields.io/github/stars/taosdata/TDengine?style=flat-square)
 - [apache/shardingsphere](https://github.com/apache/shardingsphere) - Distributed database middleware ecosystem — data sharding, read-write splitting, data encryption, and shadow database. Originally from JD.com. `JD.com` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=flat-square)
 - [apache/doris](https://github.com/apache/doris) - Real-time MPP analytical database unifying OLAP, lakehouse, and full-text/vector search in one engine — originally built at Baidu (as Palo) and now a top-level Apache Software Foundation project. `Baidu` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/doris?style=flat-square)
