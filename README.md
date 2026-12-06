@@ -49,14 +49,14 @@ Yet many of these projects remain invisible to international developers because 
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
 - [Developer Tools & Libraries](#-developer-tools--libraries) *(26)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(6)*
-- [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(10)*
+- [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(11)*
 
 **Platforms**
-- [Mobile Development](#-mobile-development) *(8)*
+- [Mobile Development](#-mobile-development) *(9)*
 - [Data & Database](#-data--database) *(7)*
 - [Security Tools](#-security-tools) *(8)*
 - [Content Management & Blogging](#-content-management--blogging) *(5)*
-- [DevOps & Monitoring](#-devops--monitoring) *(6)*
+- [DevOps & Monitoring](#-devops--monitoring) *(7)*
 - [Payments & Messaging Infra](#-payments--messaging-infra) *(7)*
 - [WeChat Ecosystem](#-wechat-ecosystem) *(22)*
 
@@ -216,7 +216,6 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [alibaba/DataX](https://github.com/alibaba/DataX) - Offline data synchronization tool for heterogeneous data sources — supports MySQL, Oracle, HDFS, Hive, and 20+ connectors. `Alibaba` `Java` ![Stars](https://img.shields.io/github/stars/alibaba/DataX?style=flat-square)
 - [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) - AI-powered E2E testing framework from ByteDance's web infra team — write browser, mobile, and desktop UI tests in plain language, using vision models to read the interface instead of brittle selectors. `ByteDance` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=flat-square)
 - [bytedance/sonic](https://github.com/bytedance/sonic) - Blazingly fast JSON serialization/deserialization library for Go, accelerated by JIT compilation and SIMD — a CloudWeGo subproject offering runtime object binding without code generation, streaming I/O, and GJSON-style path queries. `ByteDance` `Go` `EN` ![Stars](https://img.shields.io/github/stars/bytedance/sonic?style=flat-square)
-- [koishijs/koishi](https://github.com/koishijs/koishi) - Cross-platform chatbot framework — write a bot once and run it across QQ, Discord, Telegram, Feishu, and more, with a built-in web console, hot plugin reloading, and a marketplace of 3,000+ community plugins. `TypeScript` ![Stars](https://img.shields.io/github/stars/koishijs/koishi?style=flat-square)
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) - CLI from Tencent that syncs a team's AI coding-agent assets — skills, rules, MCP servers, and shared knowledge — through a plain git repo, so each teammate gets the full shared setup after a one-time install. `Tencent` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/Tencent/teamai-cli?style=flat-square)
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - Desktop toolbox bundling 75 local tools across PDF, image, audio/video, text, and AI processing in 12 categories, with a companion web app and a CLI/MCP interface. `JavaScript` ![Stars](https://img.shields.io/github/stars/ZihangDong/toolknit-desktop?style=flat-square)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - Cross-platform Chinese input method (Pinyin and Shuangpin layouts) built on a single shared Rust engine across Android, iOS, macOS, Linux, Windows, and HarmonyOS. `Rust` ![Stars](https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square)
