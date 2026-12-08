@@ -55,7 +55,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Mobile Development](#-mobile-development) *(9)*
 - [Data & Database](#-data--database) *(7)*
 - [Security Tools](#-security-tools) *(8)*
-- [Content Management & Blogging](#-content-management--blogging) *(5)*
+- [Content Management & Blogging](#-content-management--blogging) *(8)*
 - [DevOps & Monitoring](#-devops--monitoring) *(7)*
 - [Payments & Messaging Infra](#-payments--messaging-infra) *(7)*
 - [WeChat Ecosystem](#-wechat-ecosystem) *(22)*
@@ -314,6 +314,9 @@ _Website builders and content management systems._
 - [apache/answer](https://github.com/apache/answer) - Q&A platform software for building a community forum, help center, or knowledge-management system at any scale — originally built by SegmentFault, China's largest developer Q&A community, now incubating at the Apache Software Foundation. `SegmentFault` `Go` `EN` ![Stars](https://img.shields.io/github/stars/apache/answer?style=flat-square)
 - [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) - AI-powered open-source knowledge base builder from security vendor Chaitin — generates product docs, technical docs, FAQs, and blogs with built-in AI writing, Q&A, and search. `Chaitin` `TypeScript` ![Stars](https://img.shields.io/github/stars/chaitin/PandaWiki?style=flat-square)
 - [liangliangyy/DjangoBlog](https://github.com/liangliangyy/DjangoBlog) - High-performance Django blogging platform with Markdown support, Elasticsearch/Whoosh full-text search, social login, Redis caching, and a plugin system. `Python` ![Stars](https://img.shields.io/github/stars/liangliangyy/DjangoBlog?style=flat-square)
+- [zmister2016/MrDoc](https://github.com/zmister2016/MrDoc) - Self-hosted document and knowledge-base system for individuals and small teams — team collaboration, documentation publishing, and AI-powered knowledge-base Q&A. `Python` `EN` ![Stars](https://img.shields.io/github/stars/zmister2016/MrDoc?style=flat-square)
+- [88250/symphony](https://github.com/88250/symphony) - Modern community platform combining forum, Q&A, BBS, and blog features in one system — built by the B3log open-source community, the same team behind SiYuan. `Java` ![Stars](https://img.shields.io/github/stars/88250/symphony?style=flat-square)
+- [YunYouJun/valaxy](https://github.com/YunYouJun/valaxy) - Static blog framework built on Vue 3 and Vite, with built-in AI tooling support (Skills/MCP/llms.txt) and a theme/plugin ecosystem. `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/YunYouJun/valaxy?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
