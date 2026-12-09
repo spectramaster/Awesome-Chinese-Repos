@@ -48,7 +48,7 @@ Yet many of these projects remain invisible to international developers because 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
 - [Developer Tools & Libraries](#-developer-tools--libraries) *(27)*
-- [Web Scraping & Data Collection](#-web-scraping--data-collection) *(6)*
+- [Web Scraping & Data Collection](#-web-scraping--data-collection) *(5)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(11)*
 
 **Platforms**
@@ -231,7 +231,6 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 
 _Crawlers and automation tools for extracting data from Chinese (and global) platforms — from no-code visual builders to purpose-built scrapers._
 
-- [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) - Multi-platform social media crawler covering Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, and Zhihu — uses browser automation instead of reverse-engineering each platform's signing algorithm. `Python` ![Stars](https://img.shields.io/github/stars/NanmiCoder/MediaCrawler?style=flat-square)
 - [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) - Visual, no-code web crawler — design and run browser automation and scraping tasks by pointing and clicking instead of writing code. `JavaScript` `EN` ![Stars](https://img.shields.io/github/stars/NaiboWang/EasySpider?style=flat-square)
 - [putyy/res-downloader](https://github.com/putyy/res-downloader) - Cross-platform desktop tool for downloading watermark-free video, audio, and images from WeChat Channels, Mini Programs, Douyin, Kuaishou, and Xiaohongshu. `Go` ![Stars](https://img.shields.io/github/stars/putyy/res-downloader?style=flat-square)
 - [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) - Self-hosted REST API for scraping and downloading watermark-free videos and metadata from Douyin and TikTok, with an MCP server and CLI. `Python` `EN` ![Stars](https://img.shields.io/github/stars/Evil0ctal/Douyin_TikTok_Download_API?style=flat-square)
