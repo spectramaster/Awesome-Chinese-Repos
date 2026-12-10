@@ -42,12 +42,12 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(24)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(47)*
+- [AI & Machine Learning](#-ai--machine-learning) *(49)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(20)*
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(27)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(28)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(5)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(11)*
 
@@ -101,6 +101,7 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - DeepSeek's research prototype for a proactive coding agent that owns a single GitHub repo end-to-end — listens for requests over GitHub and Feishu, works the task in its own agent session, and replies with results such as a pull request, packaged as a DeepSeek Harness bundle. `DeepSeek` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/deepseek-ai/dsh-superagent-prototype?style=flat-square)
 - [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) - DeepSeek's flagship open-source model — Mixture-of-Experts architecture achieving top-tier performance at a fraction of the training cost. `DeepSeek` `Python` `EN` ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3?style=flat-square)
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Lightweight OCR and document-parsing toolkit that converts PDFs and images into structured data for LLM pipelines, supporting 100+ languages. `Baidu` `Python` `EN` ![Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square)
+- [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) - Free, offline OCR desktop app — screenshot and batch-image text recognition, PDF document OCR, and QR code scanning/generation, with built-in multilingual models and no cloud dependency. `Python` ![Stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=flat-square)
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon SuperAgent harness — sandboxed execution, persistent memory, skills, and sub-agent orchestration for research, coding, and content-creation tasks. `ByteDance` `Python` `EN` ![Stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square)
 - [fighting41love/funNLP](https://github.com/fighting41love/funNLP) - The most comprehensive Chinese NLP resource collection: sentiment lexicons, named entity recognition, text generation, knowledge graphs, and 50+ datasets. `Python` ![Stars](https://img.shields.io/github/stars/fighting41love/funNLP?style=flat-square)
 - [opendatalab/MinerU](https://github.com/opendatalab/MinerU) - Document-parsing toolkit from Shanghai AI Lab that converts PDFs, scanned documents, and Office files into clean Markdown/JSON for LLM and RAG pipelines, with layout analysis and OCR built in. `Shanghai AI Lab` `Python` `EN` ![Stars](https://img.shields.io/github/stars/opendatalab/MinerU?style=flat-square)
@@ -144,6 +145,7 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) - Toolkit for compressing, quantizing, and serving LLMs from Shanghai AI Lab — TurboMind and PyTorch inference backends with persistent batching, blocked KV cache, and quantization, supporting InternLM, Llama, Qwen, and other mainstream model families. `Shanghai AI Lab` `Python` `EN` ![Stars](https://img.shields.io/github/stars/InternLM/lmdeploy?style=flat-square)
 - [MiniMax-AI/MiniMax-M2](https://github.com/MiniMax-AI/MiniMax-M2) - MiniMax's open-weight Mixture-of-Experts model built specifically for agentic coding and tool-use workflows, tuned for fast, low-cost multi-step agent loops. `MiniMax` `EN` ![Stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-M2?style=flat-square)
 - [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - StepFun's end-to-end audio-native multimodal LLM, unifying speech recognition, paralinguistic/emotion understanding, and expressive speech generation for real-time voice conversation in one model. `StepFun` `Python` `EN` ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2?style=flat-square)
+- [TencentCloudADP/youtu-agent](https://github.com/TencentCloudADP/youtu-agent) - Tencent Youtu Lab's framework for building, running, and evaluating autonomous agents — YAML-based agent configuration, automatic tool/config generation, and benchmark evaluation (e.g. WebWalkerQA) on top of the OpenAI Agents SDK. `Tencent` `Python` `EN` ![Stars](https://img.shields.io/github/stars/TencentCloudADP/youtu-agent?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -201,6 +203,7 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [ant-design/ant-design](https://github.com/ant-design/ant-design) - Enterprise-class UI design language and React component library from Ant Group — 70+ high-quality components powering countless production applications worldwide. `Ant Group` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/ant-design/ant-design?style=flat-square)
 - [ventoy/Ventoy](https://github.com/ventoy/Ventoy) - Turns a USB drive into a multiboot disk — copy multiple ISO, WIM, IMG, VHD(x), or EFI files onto it directly and pick which one to boot from a menu, no reformatting needed between OSes. `C` `EN` ![Stars](https://img.shields.io/github/stars/ventoy/Ventoy?style=flat-square)
 - [apache/echarts](https://github.com/apache/echarts) - Powerful, highly customizable charting and data visualization library, originally built by Baidu engineers and now a top-level Apache Software Foundation project. `Baidu` `JavaScript` `EN` ![Stars](https://img.shields.io/github/stars/apache/echarts?style=flat-square)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - AI-powered code review CLI that started as Alibaba's internal tool — reads git diffs, sends changed files to a configurable LLM agent with tool-use abilities, and produces line-level review comments, with a full-file scan mode too. `Alibaba` `Go` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square)
 - [iamkun/dayjs](https://github.com/iamkun/dayjs) - 2KB immutable date-time library with a Moment.js-compatible API for parsing, formatting, and manipulating dates — zero dependencies, used across countless JavaScript and TypeScript projects. `JavaScript` `EN` ![Stars](https://img.shields.io/github/stars/iamkun/dayjs?style=flat-square)
 - [alibaba/arthas](https://github.com/alibaba/arthas) - Java diagnostic tool for production — inspect class loading, trace method execution, monitor JVM metrics, and hot-swap code without restarting. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/arthas?style=flat-square)
 - [alibaba/nacos](https://github.com/alibaba/nacos) - Dynamic service discovery, configuration management, and service management platform for building cloud-native applications. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/nacos?style=flat-square)
