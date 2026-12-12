@@ -39,7 +39,7 @@ Yet many of these projects remain invisible to international developers because 
 ## Contents
 
 **Learning**
-- [Learning & Education](#-learning--education) *(24)*
+- [Learning & Education](#-learning--education) *(25)*
 
 **AI**
 - [AI & Machine Learning](#-ai--machine-learning) *(52)*
@@ -47,7 +47,7 @@ Yet many of these projects remain invisible to international developers because 
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(28)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(30)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(5)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(11)*
 
@@ -90,6 +90,7 @@ _Comprehensive learning resources, interview preparation, and programming guides
 - [liyupi/sql-mother](https://github.com/liyupi/sql-mother) - Interactive, gamified SQL tutorial website — learn SQL from zero to advanced through coding challenges. `TypeScript` ![Stars](https://img.shields.io/github/stars/liyupi/sql-mother?style=flat-square)
 - [youngyangyang04/llm-master](https://github.com/youngyangyang04/llm-master) - Full-stack LLM engineering curriculum covering prompt engineering, RAG, agents, fine-tuning (SFT/RLHF/DPO/LoRA), Transformer internals, and production deployment, with 150+ tutorials and interview prep. ![Stars](https://img.shields.io/github/stars/youngyangyang04/llm-master?style=flat-square)
 - [IAAR-Shanghai/Awesome-AI-Memory](https://github.com/IAAR-Shanghai/Awesome-AI-Memory) - Continuously updated knowledge base on AI memory for LLMs and agents — curates 1,300+ papers and 100+ open-source projects on long-term/episodic/semantic memory, retrieval, and memory-native system design. ![Stars](https://img.shields.io/github/stars/IAAR-Shanghai/Awesome-AI-Memory?style=flat-square)
+- [doocs/source-code-hunter](https://github.com/doocs/source-code-hunter) - Deep-dive source code analysis of mainstream Java ecosystem frameworks and middleware — Spring, MyBatis, Netty, Dubbo, Redis, and Tomcat — explaining internal implementation rather than just usage. ![Stars](https://img.shields.io/github/stars/doocs/source-code-hunter?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -230,6 +231,8 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - Desktop toolbox bundling 75 local tools across PDF, image, audio/video, text, and AI processing in 12 categories, with a companion web app and a CLI/MCP interface. `JavaScript` ![Stars](https://img.shields.io/github/stars/ZihangDong/toolknit-desktop?style=flat-square)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - Cross-platform Chinese input method (Pinyin and Shuangpin layouts) built on a single shared Rust engine across Android, iOS, macOS, Linux, Windows, and HarmonyOS. `Rust` ![Stars](https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square)
 - [LingCore/WinShun](https://github.com/LingCore/WinShun) - Free, open-source Windows search launcher — double-press Ctrl to search files by pinyin, full-text search inside Word/Excel/PDF, clipboard history, and an extensible plugin system with a built-in AI/MCP assistant; an Everything/Listary alternative. `C++` ![Stars](https://img.shields.io/github/stars/LingCore/WinShun?style=flat-square)
+- [baidu/amis](https://github.com/baidu/amis) - Low-code frontend framework from Baidu that renders complete pages — forms, CRUD tables, dashboards — from a single JSON configuration, plus a visual drag-and-drop editor for non-developers. `Baidu` ![Stars](https://img.shields.io/github/stars/baidu/amis?style=flat-square)
+- [opentiny/tiny-engine](https://github.com/opentiny/tiny-engine) - Low-code engine from Huawei's OpenTiny project for building custom low-code platforms — generates deployable source code, supports cross-framework components, and allows secondary development or embedding into existing systems. `Huawei` `EN` ![Stars](https://img.shields.io/github/stars/opentiny/tiny-engine?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
