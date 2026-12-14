@@ -42,8 +42,8 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(52)*
-- [AI Applications & Chatbots](#-ai-applications--chatbots) *(20)*
+- [AI & Machine Learning](#-ai--machine-learning) *(54)*
+- [AI Applications & Chatbots](#-ai-applications--chatbots) *(21)*
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
@@ -150,6 +150,8 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [MiniMax-AI/MiniMax-M2](https://github.com/MiniMax-AI/MiniMax-M2) - MiniMax's open-weight Mixture-of-Experts model built specifically for agentic coding and tool-use workflows, tuned for fast, low-cost multi-step agent loops. `MiniMax` `EN` ![Stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-M2?style=flat-square)
 - [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) - Go framework for building production AI agent systems, built on Tencent's tRPC ecosystem — LLM agents, graph workflows, tool calling, session/memory state, and knowledge retrieval, with A2A, AG-UI, and MCP integration plus OpenTelemetry observability. `Tencent` `Go` `EN` ![Stars](https://img.shields.io/github/stars/trpc-group/trpc-agent-go?style=flat-square)
 - [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - StepFun's end-to-end audio-native multimodal LLM, unifying speech recognition, paralinguistic/emotion understanding, and expressive speech generation for real-time voice conversation in one model. `StepFun` `Python` `EN` ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2?style=flat-square)
+- [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - Alibaba Qwen team's unified generation model that represents vision, language, and audio in one shared, interpretable code format — SVG-style markup that renders into images, animated scenes, multilingual text, and synthesized speech. `Alibaba` `EN` ![Stars](https://img.shields.io/github/stars/QwenLM/Qwen-SVG?style=flat-square)
+- [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) - Real-time video generation model family from Shengshu AI — Avatar animates a portrait with lip-synced speech and gesture, and Editing restyles live or recorded video from text and reference-image prompts, both streaming at 1080p on consumer GPUs. `Shengshu AI` `Python` `EN` ![Stars](https://img.shields.io/github/stars/shengshu-ai/Vidu-S3?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -177,6 +179,7 @@ _Ready-to-deploy AI application platforms and chat interfaces built by Chinese t
 - [wquguru/cicada](https://github.com/wquguru/cicada) - Live bilingual subtitles, simultaneous interpreting, and AI-structured meeting notes for any call or stream (Tencent Meeting, Feishu, DingTalk, Zoom, Teams, YouTube, and more) on Mac, Windows, Linux, and Android — with on-device speech recognition on Apple silicon. `Swift` `EN` ![Stars](https://img.shields.io/github/stars/wquguru/cicada?style=flat-square)
 - [Edwardxlai/easyread](https://github.com/Edwardxlai/easyread) - Desktop app for reading research papers at a comfortable pace — drop in a PDF or arXiv ID and read as the first passage translates, with side-by-side original/translation view, inline highlights and notes, and an "ask the library" AI search over everything you've read. `Python` ![Stars](https://img.shields.io/github/stars/Edwardxlai/easyread?style=flat-square)
 - [agents-universe/agents-universe](https://github.com/agents-universe/agents-universe) - Open-source enterprise AI agent platform that doubles as a team's shared context store — an Agentic RAG knowledge base backs 13 built-in agents (product owner, tech lead, QA, pentest, and more), with Jira/Confluence/Git/MCP integration and one-command Docker self-hosting. `Python` `Vue` ![Stars](https://img.shields.io/github/stars/agents-universe/agents-universe?style=flat-square)
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Agent-native platform from HKUDS that turns any topic into a playable, interactive learning game generated on the fly, with a public GameHub for browsing and sharing creations. `HKUDS` `JavaScript` `EN` ![Stars](https://img.shields.io/github/stars/HKUDS/Game-Anything?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
