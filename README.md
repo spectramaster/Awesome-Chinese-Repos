@@ -42,7 +42,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(54)*
+- [AI & Machine Learning](#-ai--machine-learning) *(57)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(21)*
 
 **Systems & Frameworks**
@@ -152,6 +152,9 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - Alibaba Qwen team's unified generation model that represents vision, language, and audio in one shared, interpretable code format — SVG-style markup that renders into images, animated scenes, multilingual text, and synthesized speech. `Alibaba` `EN` ![Stars](https://img.shields.io/github/stars/QwenLM/Qwen-SVG?style=flat-square)
 - [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - StepFun's end-to-end audio-native multimodal LLM, unifying speech recognition, paralinguistic/emotion understanding, and expressive speech generation for real-time voice conversation in one model. `StepFun` `Python` `EN` ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2?style=flat-square)
 - [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) - Real-time video generation model family from Shengshu AI — Avatar animates a portrait with lip-synced speech and gesture, and Editing restyles live or recorded video from text and reference-image prompts, both streaming at 1080p on consumer GPUs. `Shengshu AI` `Python` `EN` ![Stars](https://img.shields.io/github/stars/shengshu-ai/Vidu-S3?style=flat-square)
+- [alibaba/page-agent](https://github.com/alibaba/page-agent) - In-page JavaScript GUI agent that gives any web page its own AI assistant — reads and manipulates the DOM directly (no screenshots or vision models needed), works with any LLM, and ships an optional Chrome extension and MCP server for cross-tab control. `Alibaba` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/page-agent?style=flat-square)
+- [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - DeepSeek's "contexts optical compression" model — renders long text as images and re-encodes it through a vision encoder into far fewer tokens, letting LLMs process lengthy documents at a fraction of the usual token cost. `DeepSeek` `Python` `EN` ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-OCR?style=flat-square)
+- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) - Alibaba Qwen team's flagship vision-language model series built on Qwen3 — image and video understanding, visual grounding, and long-context multimodal reasoning across a range of model sizes. `Alibaba` `EN` ![Stars](https://img.shields.io/github/stars/QwenLM/Qwen3-VL?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
