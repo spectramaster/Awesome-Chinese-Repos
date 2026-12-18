@@ -47,13 +47,13 @@ Yet many of these projects remain invisible to international developers because 
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(30)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(31)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(8)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(11)*
 
 **Platforms**
 - [Mobile Development](#-mobile-development) *(9)*
-- [Data & Database](#-data--database) *(7)*
+- [Data & Database](#-data--database) *(9)*
 - [Security Tools](#-security-tools) *(8)*
 - [Content Management & Blogging](#-content-management--blogging) *(8)*
 - [DevOps & Monitoring](#-devops--monitoring) *(7)*
@@ -233,6 +233,7 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [alibaba/DataX](https://github.com/alibaba/DataX) - Offline data synchronization tool for heterogeneous data sources — supports MySQL, Oracle, HDFS, Hive, and 20+ connectors. `Alibaba` `Java` ![Stars](https://img.shields.io/github/stars/alibaba/DataX?style=flat-square)
 - [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) - AI-powered E2E testing framework from ByteDance's web infra team — write browser, mobile, and desktop UI tests in plain language, using vision models to read the interface instead of brittle selectors. `ByteDance` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=flat-square)
 - [bytedance/sonic](https://github.com/bytedance/sonic) - Blazingly fast JSON serialization/deserialization library for Go, accelerated by JIT compilation and SIMD — a CloudWeGo subproject offering runtime object binding without code generation, streaming I/O, and GJSON-style path queries. `ByteDance` `Go` `EN` ![Stars](https://img.shields.io/github/stars/bytedance/sonic?style=flat-square)
+- [xaboy/form-create](https://github.com/xaboy/form-create) - Low-code dynamic form library that renders complex forms from a single JSON schema, with a visual drag-and-drop designer and mobile support — widely deployed in government, OA, and ERP systems. `JavaScript` ![Stars](https://img.shields.io/github/stars/xaboy/form-create?style=flat-square)
 - [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) - Dependency-free automation kernel that lets terminal coding agents (Claude Code, Codex, etc.) keep working unattended on one machine — pluggable event sources, notification channels (Feishu, DingTalk, WeCom, Slack, Discord), and deploy pipelines, with a card-based approval flow for decisions that need a human. `TypeScript` ![Stars](https://img.shields.io/github/stars/KKKKhazix/agent-autoloop?style=flat-square)
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) - CLI from Tencent that syncs a team's AI coding-agent assets — skills, rules, MCP servers, and shared knowledge — through a plain git repo, so each teammate gets the full shared setup after a one-time install. `Tencent` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/Tencent/teamai-cli?style=flat-square)
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - Desktop toolbox bundling 75 local tools across PDF, image, audio/video, text, and AI processing in 12 categories, with a companion web app and a CLI/MCP interface. `JavaScript` ![Stars](https://img.shields.io/github/stars/ZihangDong/toolknit-desktop?style=flat-square)
@@ -300,10 +301,12 @@ _Distributed databases and data infrastructure — where Chinese engineering shi
 - [milvus-io/milvus](https://github.com/milvus-io/milvus) - Purpose-built vector database for AI applications — similarity search on billion-scale vectors for RAG, recommendation, and image search. `Zilliz` `Go` `EN` ![Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=flat-square)
 - [pingcap/tidb](https://github.com/pingcap/tidb) - Distributed SQL database with horizontal scalability, MySQL compatibility, and strong consistency. Handles hybrid OLTP & OLAP workloads, with native vector search for agentic use cases. `PingCAP` `Go` `EN` ![Stars](https://img.shields.io/github/stars/pingcap/tidb?style=flat-square)
 - [taosdata/TDengine](https://github.com/taosdata/TDengine) - High-performance, SQL-compatible time-series database purpose-built for IoT and Industrial IoT workloads, with built-in stream processing, caching, and data subscription. `TDengine` `C` `EN` ![Stars](https://img.shields.io/github/stars/taosdata/TDengine?style=flat-square)
+- [dataease/dataease](https://github.com/dataease/dataease) - Open-source BI platform for building dashboards and reports with drag-and-drop chart design, positioned as a free alternative to Tableau, with native connectors for major databases and spreadsheets. `FIT2CLOUD` `Java` ![Stars](https://img.shields.io/github/stars/dataease/dataease?style=flat-square)
 - [apache/shardingsphere](https://github.com/apache/shardingsphere) - Distributed database middleware ecosystem — data sharding, read-write splitting, data encryption, and shadow database. Originally from JD.com. `JD.com` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=flat-square)
 - [tikv/tikv](https://github.com/tikv/tikv) - Distributed, transactional key-value database built in Rust — the CNCF-graduated storage engine originally created by PingCAP to power TiDB, usable standalone for custom distributed systems. `PingCAP` `Rust` `EN` ![Stars](https://img.shields.io/github/stars/tikv/tikv?style=flat-square)
 - [apache/doris](https://github.com/apache/doris) - Real-time MPP analytical database unifying OLAP, lakehouse, and full-text/vector search in one engine — originally built at Baidu (as Palo) and now a top-level Apache Software Foundation project. `Baidu` `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/doris?style=flat-square)
 - [oceanbase/oceanbase](https://github.com/oceanbase/oceanbase) - Ant Group's unified distributed HTAP database — MySQL-compatible with native vector support, engineered to survive China's Double 11 shopping festival at extreme transaction scale. `Ant Group` `C++` `EN` ![Stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=flat-square)
+- [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) - Free, open-source reporting and BI engine — drag-and-drop report/dashboard design, Excel-like online editing, data entry forms, and AI-generated reports from natural language, positioned as a free alternative to commercial Chinese reporting tools. `Java` ![Stars](https://img.shields.io/github/stars/jeecgboot/jimureport?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
