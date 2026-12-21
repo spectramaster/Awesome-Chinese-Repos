@@ -42,7 +42,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(57)*
+- [AI & Machine Learning](#-ai--machine-learning) *(60)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(21)*
 
 **Systems & Frameworks**
@@ -155,6 +155,9 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) - Go framework for building production AI agent systems, built on Tencent's tRPC ecosystem — LLM agents, graph workflows, tool calling, session/memory state, and knowledge retrieval, with A2A, AG-UI, and MCP integration plus OpenTelemetry observability. `Tencent` `Go` `EN` ![Stars](https://img.shields.io/github/stars/trpc-group/trpc-agent-go?style=flat-square)
 - [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) - Real-time video generation model family from Shengshu AI — Avatar animates a portrait with lip-synced speech and gesture, and Editing restyles live or recorded video from text and reference-image prompts, both streaming at 1080p on consumer GPUs. `Shengshu AI` `Python` `EN` ![Stars](https://img.shields.io/github/stars/shengshu-ai/Vidu-S3?style=flat-square)
 - [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - StepFun's end-to-end audio-native multimodal LLM, unifying speech recognition, paralinguistic/emotion understanding, and expressive speech generation for real-time voice conversation in one model. `StepFun` `Python` `EN` ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-Audio2?style=flat-square)
+- [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Baidu's image-to-SVG vectorization model built on DeepSeek-OCR — encodes images up to 2048×2048 without tiling and decodes them into structured, editable SVG through a sparse mixture-of-experts decoder, aiming to preserve small text and thin strokes for diagrams, charts, and CAD-style drawings. `Baidu` `Python` `EN` ![Stars](https://img.shields.io/github/stars/baidu/Unlimited-SVG?style=flat-square)
+- [QwenLM/Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) - Alibaba Qwen team's flagship open-weight image generation and editing model (~7B parameters) — native transparent (RGBA) output, multi-reference editing with up to 10 input images, and a Turbo variant for 8-step inference. `Alibaba` `Python` `EN` ![Stars](https://img.shields.io/github/stars/QwenLM/Qwen-Image-2.1?style=flat-square)
+- [Tencent-Hunyuan/Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) - Tencent Hunyuan's memory SDK for self-evolving LLM agents — layered long-term memory for chat, two-layer fact/experience memory for work sessions, and diff-based history tracking for coding agents, with a companion desktop app that consolidates histories across AI tools. `Tencent` `Python` `EN` ![Stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-Memory?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
