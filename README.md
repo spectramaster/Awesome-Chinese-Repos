@@ -56,7 +56,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Data & Database](#-data--database) *(9)*
 - [Security Tools](#-security-tools) *(8)*
 - [Content Management & Blogging](#-content-management--blogging) *(8)*
-- [DevOps & Monitoring](#-devops--monitoring) *(7)*
+- [DevOps & Monitoring](#-devops--monitoring) *(8)*
 - [Payments & Messaging Infra](#-payments--messaging-infra) *(7)*
 - [WeChat Ecosystem](#-wechat-ecosystem) *(23)*
 
@@ -355,6 +355,7 @@ _Infrastructure monitoring and operations tools._
 - [ccfos/nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting and monitoring platform for metrics, logs, and databases, with a built-in AI agent and MCP server. Originated at Didi, now maintained by the Flashcat/CCF open-source community. `Didi` `Go` `EN` ![Stars](https://img.shields.io/github/stars/ccfos/nightingale?style=flat-square)
 - [apache/hertzbeat](https://github.com/apache/hertzbeat) - Real-time monitoring system — agentless monitoring for servers, databases, middleware, cloud native, and custom metrics. Graduated from the Dromara community to the Apache Software Foundation. `Java` `EN` ![Stars](https://img.shields.io/github/stars/apache/hertzbeat?style=flat-square)
 - [chaosblade-io/chaosblade](https://github.com/chaosblade-io/chaosblade) - Chaos engineering toolkit for injecting controlled faults — CPU, memory, network, disk, and process faults, plus container/Kubernetes pod and node failures — to test system resilience. Originated inside Alibaba. `Alibaba` `EN` ![Stars](https://img.shields.io/github/stars/chaosblade-io/chaosblade?style=flat-square)
+- [a597873885/webfunny_monitor](https://github.com/a597873885/webfunny_monitor) - All-in-one observability system combining frontend RUM, backend APM, and business event tracking behind a single no-code probe, with OpenTelemetry support, error/performance analysis, and session replay for pinpointing user issues. `JavaScript` ![Stars](https://img.shields.io/github/stars/a597873885/webfunny_monitor?style=flat-square)
 - [tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud) - Comprehensive Linux monitoring: hardware, CPU, memory, disk I/O, GPU, Docker, Kubernetes, network traffic, processes, and log monitoring with alerting. `Java` ![Stars](https://img.shields.io/github/stars/tianshiyeben/wgcloud?style=flat-square)
 
 **[⬆ back to top](#contents)**
