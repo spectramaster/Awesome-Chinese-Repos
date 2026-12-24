@@ -42,7 +42,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(60)*
+- [AI & Machine Learning](#-ai--machine-learning) *(63)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(21)*
 
 **Systems & Frameworks**
@@ -158,6 +158,9 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Baidu's image-to-SVG vectorization model built on DeepSeek-OCR — encodes images up to 2048×2048 without tiling and decodes them into structured, editable SVG through a sparse mixture-of-experts decoder, aiming to preserve small text and thin strokes for diagrams, charts, and CAD-style drawings. `Baidu` `Python` `EN` ![Stars](https://img.shields.io/github/stars/baidu/Unlimited-SVG?style=flat-square)
 - [QwenLM/Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) - Alibaba Qwen team's flagship open-weight image generation and editing model (~7B parameters) — native transparent (RGBA) output, multi-reference editing with up to 10 input images, and a Turbo variant for 8-step inference. `Alibaba` `Python` `EN` ![Stars](https://img.shields.io/github/stars/QwenLM/Qwen-Image-2.1?style=flat-square)
 - [Tencent-Hunyuan/Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) - Tencent Hunyuan's memory SDK for self-evolving LLM agents — layered long-term memory for chat, two-layer fact/experience memory for work sessions, and diff-based history tracking for coding agents, with a companion desktop app that consolidates histories across AI tools. `Tencent` `Python` `EN` ![Stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-Memory?style=flat-square)
+- [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) - DeepSeek's library of optimized Multi-head Latent Attention kernels for NVIDIA GPUs and Huawei Ascend NPUs, powering inference of the DeepSeek model line and widely adopted by inference engines such as vLLM and SGLang. `DeepSeek` `C++` `EN` ![Stars](https://img.shields.io/github/stars/deepseek-ai/FlashMLA?style=flat-square)
+- [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) - Tencent's open-source image-to-3D generation pipeline — turns a single image into a high-fidelity textured 3D mesh with production-ready PBR materials. `Tencent` `Python` `EN` ![Stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hunyuan3D-2.1?style=flat-square)
+- [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) - Low-code framework for building RAG pipelines by composing retrieval, reasoning, and generation steps as interchangeable MCP servers, cutting the code needed to assemble complex RAG systems. `OpenBMB` `Python` `EN` ![Stars](https://img.shields.io/github/stars/OpenBMB/UltraRAG?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
