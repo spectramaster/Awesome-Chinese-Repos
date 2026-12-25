@@ -42,8 +42,8 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(63)*
-- [AI Applications & Chatbots](#-ai-applications--chatbots) *(21)*
+- [AI & Machine Learning](#-ai--machine-learning) *(65)*
+- [AI Applications & Chatbots](#-ai-applications--chatbots) *(22)*
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
@@ -161,6 +161,8 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) - DeepSeek's library of optimized Multi-head Latent Attention kernels for NVIDIA GPUs and Huawei Ascend NPUs, powering inference of the DeepSeek model line and widely adopted by inference engines such as vLLM and SGLang. `DeepSeek` `C++` `EN` ![Stars](https://img.shields.io/github/stars/deepseek-ai/FlashMLA?style=flat-square)
 - [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) - Tencent's open-source image-to-3D generation pipeline — turns a single image into a high-fidelity textured 3D mesh with production-ready PBR materials. `Tencent` `Python` `EN` ![Stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hunyuan3D-2.1?style=flat-square)
 - [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) - Low-code framework for building RAG pipelines by composing retrieval, reasoning, and generation steps as interchangeable MCP servers, cutting the code needed to assemble complex RAG systems. `OpenBMB` `Python` `EN` ![Stars](https://img.shields.io/github/stars/OpenBMB/UltraRAG?style=flat-square)
+- [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) - Alibaba Tongyi Lab's multi-agent framework for building transparent, debuggable agent systems — native support for tool use, multi-agent orchestration, and long-term memory, with first-class tracing so developers can see and understand what an agent is doing. `Alibaba` `Python` `EN` ![Stars](https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat-square)
+- [mindspore-ai/mindspore](https://github.com/mindspore-ai/mindspore) - Huawei's open-source deep learning training/inference framework for mobile, edge, and cloud — supports both graph and eager execution modes and is the default framework for Huawei's Ascend AI hardware. `Huawei` `Python` `EN` ![Stars](https://img.shields.io/github/stars/mindspore-ai/mindspore?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -189,6 +191,7 @@ _Ready-to-deploy AI application platforms and chat interfaces built by Chinese t
 - [wquguru/cicada](https://github.com/wquguru/cicada) - Live bilingual subtitles, simultaneous interpreting, and AI-structured meeting notes for any call or stream (Tencent Meeting, Feishu, DingTalk, Zoom, Teams, YouTube, and more) on Mac, Windows, Linux, and Android — with on-device speech recognition on Apple silicon. `Swift` `EN` ![Stars](https://img.shields.io/github/stars/wquguru/cicada?style=flat-square)
 - [Edwardxlai/easyread](https://github.com/Edwardxlai/easyread) - Desktop app for reading research papers at a comfortable pace — drop in a PDF or arXiv ID and read as the first passage translates, with side-by-side original/translation view, inline highlights and notes, and an "ask the library" AI search over everything you've read. `Python` ![Stars](https://img.shields.io/github/stars/Edwardxlai/easyread?style=flat-square)
 - [agents-universe/agents-universe](https://github.com/agents-universe/agents-universe) - Open-source enterprise AI agent platform that doubles as a team's shared context store — an Agentic RAG knowledge base backs 13 built-in agents (product owner, tech lead, QA, pentest, and more), with Jira/Confluence/Git/MCP integration and one-command Docker self-hosting. `Python` `Vue` ![Stars](https://img.shields.io/github/stars/agents-universe/agents-universe?style=flat-square)
+- [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) - ByteDance's all-in-one AI agent development platform — visual workflow, plugin, and knowledge-base builders for creating, debugging, and deploying agents, powering the public Coze product. `ByteDance` `Go` `TypeScript` `EN` ![Stars](https://img.shields.io/github/stars/coze-dev/coze-studio?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
