@@ -47,7 +47,7 @@ Yet many of these projects remain invisible to international developers because 
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(32)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(33)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(8)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(12)*
 
@@ -58,7 +58,7 @@ Yet many of these projects remain invisible to international developers because 
 - [Content Management & Blogging](#-content-management--blogging) *(8)*
 - [DevOps & Monitoring](#-devops--monitoring) *(8)*
 - [Payments & Messaging Infra](#-payments--messaging-infra) *(7)*
-- [WeChat Ecosystem](#-wechat-ecosystem) *(23)*
+- [WeChat Ecosystem](#-wechat-ecosystem) *(25)*
 
 ---
 
@@ -249,6 +249,7 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - Desktop toolbox bundling 75 local tools across PDF, image, audio/video, text, and AI processing in 12 categories, with a companion web app and a CLI/MCP interface. `JavaScript` ![Stars](https://img.shields.io/github/stars/ZihangDong/toolknit-desktop?style=flat-square)
 - [opentiny/tiny-engine](https://github.com/opentiny/tiny-engine) - Low-code engine from Huawei's OpenTiny project for building custom low-code platforms — generates deployable source code, supports cross-framework components, and allows secondary development or embedding into existing systems. `Huawei` `EN` ![Stars](https://img.shields.io/github/stars/opentiny/tiny-engine?style=flat-square)
 - [LingCore/WinShun](https://github.com/LingCore/WinShun) - Free, open-source Windows search launcher — double-press Ctrl to search files by pinyin, full-text search inside Word/Excel/PDF, clipboard history, and an extensible plugin system with a built-in AI/MCP assistant; an Everything/Listary alternative. `C++` ![Stars](https://img.shields.io/github/stars/LingCore/WinShun?style=flat-square)
+- [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian) - Open-source, cross-platform intelligent Chinese input method — whole-sentence prediction, error correction, and on-device learning with no cloud dependency, supporting Pinyin, Shuangpin, and Wubi. `Rust` ![Stars](https://img.shields.io/github/stars/qingjian-team/qingjian?style=flat-square)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - Cross-platform Chinese input method (Pinyin and Shuangpin layouts) built on a single shared Rust engine across Android, iOS, macOS, Linux, Windows, and HarmonyOS. `Rust` ![Stars](https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square)
 
 **[⬆ back to top](#contents)**
@@ -399,9 +400,11 @@ _Related: [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels
 - [w7corp/easywechat](https://github.com/w7corp/easywechat) - Widely-used PHP SDK for WeChat integration — official accounts, mini programs, WeChat Pay, and the open platform, distilled into a simple, consistent API. `PHP` ![Stars](https://img.shields.io/github/stars/w7corp/easywechat?style=flat-square)
 - [JeffreySu/WeiXinMPSDK](https://github.com/JeffreySu/WeiXinMPSDK) - Mature .NET SDK for the WeChat ecosystem (Senparc.Weixin) — covers official accounts, mini programs, mini games, WeChat Pay, and enterprise WeChat across .NET Framework and .NET Core/6+. `C#` ![Stars](https://img.shields.io/github/stars/JeffreySu/WeiXinMPSDK?style=flat-square)
 - [buuing/lucky-canvas](https://github.com/buuing/lucky-canvas) - Canvas-based lucky-draw widget (wheel, grid, and slot-machine styles) — one codebase adapts to JS, Vue, React, Taro, UniApp, and WeChat Mini Programs. `TypeScript` ![Stars](https://img.shields.io/github/stars/buuing/lucky-canvas?style=flat-square)
+- [wechat-miniprogram/miniprogram-demo](https://github.com/wechat-miniprogram/miniprogram-demo) - Official WeChat team example repository for Mini Program components, APIs, and cloud-development features — the canonical reference for Mini Program development patterns. `Tencent` `JavaScript` ![Stars](https://img.shields.io/github/stars/wechat-miniprogram/miniprogram-demo?style=flat-square)
 - [ecomfe/echarts-for-weixin](https://github.com/ecomfe/echarts-for-weixin) - Official WeChat Mini Program port of Apache ECharts from Baidu's front-end team — renders the same charting library used on the web inside a mini program canvas component. `Baidu` `JavaScript` ![Stars](https://img.shields.io/github/stars/ecomfe/echarts-for-weixin?style=flat-square)
 - [Ackites/KillWxapkg](https://github.com/Ackites/KillWxapkg) - Automated WeChat Mini Program decompilation tool — for security assessment, reverse engineering, and debugging. `Go` ![Stars](https://img.shields.io/github/stars/Ackites/KillWxapkg?style=flat-square)
 - [Tencent/kbone](https://github.com/Tencent/kbone) - Official WeChat team solution for isomorphic web/Mini Program development — simulates a browser environment so existing Vue/React/Preact web code can run inside a Mini Program with minimal changes. `Tencent` `JavaScript` ![Stars](https://img.shields.io/github/stars/Tencent/kbone?style=flat-square)
+- [jd-opensource/taro-ui](https://github.com/jd-opensource/taro-ui) - JD's official cross-platform UI component library for the Taro framework — one component set deploys to WeChat, Alipay, Baidu, and ByteDance mini programs plus H5 and React Native. `JD.com` `TypeScript` ![Stars](https://img.shields.io/github/stars/jd-opensource/taro-ui?style=flat-square)
 - [didi/mpx](https://github.com/didi/mpx) - Enhanced cross-platform Mini Program framework from Didi — compiles Vue-like syntax directly against each platform's native Mini Program capabilities (rather than simulating a browser), targeting WeChat/Alipay/Baidu/ByteDance mini programs, Web, and React Native. `Didi` `JavaScript` ![Stars](https://img.shields.io/github/stars/didi/mpx?style=flat-square)
 - [jin-yufeng/mp-html](https://github.com/jin-yufeng/mp-html) - Rich-text component that renders and edits HTML inside WeChat, QQ, Baidu, Alipay, and ByteDance mini programs (and uni-app) — tables, video, SVG, and LaTeX support, since mini programs can't render raw HTML natively. `JavaScript` ![Stars](https://img.shields.io/github/stars/jin-yufeng/mp-html?style=flat-square)
 - [WecomTeam/wecom-cli](https://github.com/WecomTeam/wecom-cli) - Command-line tool for WeCom (Enterprise WeChat) covering messaging, email, documents, calendar, meetings, and contacts — built with Agent Skills support so both humans and AI agents can drive it from a terminal. `Rust` ![Stars](https://img.shields.io/github/stars/WecomTeam/wecom-cli?style=flat-square)
