@@ -42,12 +42,12 @@ Yet many of these projects remain invisible to international developers because 
 - [Learning & Education](#-learning--education) *(25)*
 
 **AI**
-- [AI & Machine Learning](#-ai--machine-learning) *(65)*
+- [AI & Machine Learning](#-ai--machine-learning) *(66)*
 - [AI Applications & Chatbots](#-ai-applications--chatbots) *(22)*
 
 **Systems & Frameworks**
 - [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels) *(10)*
-- [Developer Tools & Libraries](#-developer-tools--libraries) *(33)*
+- [Developer Tools & Libraries](#-developer-tools--libraries) *(34)*
 - [Web Scraping & Data Collection](#-web-scraping--data-collection) *(8)*
 - [Backend Frameworks & Middleware](#-backend-frameworks--middleware) *(12)*
 
@@ -104,6 +104,7 @@ _Large language models, NLP toolkits, OCR engines, and training frameworks from 
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon SuperAgent harness — sandboxed execution, persistent memory, skills, and sub-agent orchestration for research, coding, and content-creation tasks. `ByteDance` `Python` `EN` ![Stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square)
 - [opendatalab/MinerU](https://github.com/opendatalab/MinerU) - Document-parsing toolkit from Shanghai AI Lab that converts PDFs, scanned documents, and Office files into clean Markdown/JSON for LLM and RAG pipelines, with layout analysis and OCR built in. `Shanghai AI Lab` `Python` `EN` ![Stars](https://img.shields.io/github/stars/opendatalab/MinerU?style=flat-square)
 - [fighting41love/funNLP](https://github.com/fighting41love/funNLP) - The most comprehensive Chinese NLP resource collection: sentiment lexicons, named entity recognition, text generation, knowledge graphs, and 50+ datasets. `Python` ![Stars](https://img.shields.io/github/stars/fighting41love/funNLP?style=flat-square)
+- [dongrixinyu/JioNLP](https://github.com/dongrixinyu/JioNLP) - Python preprocessing and parsing toolkit for Chinese NLP — regex-based extraction, time-expression parsing, text cleaning, and data augmentation that cuts boilerplate from Chinese text pipelines. `Python` ![Stars](https://img.shields.io/github/stars/dongrixinyu/JioNLP?style=flat-square)
 - [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) - Unified, low-code fine-tuning framework covering 100+ LLMs and VLMs — LoRA/QLoRA and full-parameter tuning, RLHF/DPO/PPO/GRPO, and a web UI, with an ACL 2024 paper behind it; one of the most widely adopted open-source fine-tuning toolkits. `Beihang University` `Python` `EN` ![Stars](https://img.shields.io/github/stars/hiyouga/LlamaFactory?style=flat-square)
 - [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) - Few-shot voice-cloning and text-to-speech WebUI — clones a voice from under a minute of reference audio for cross-lingual TTS and voice conversion; originally created by RVC-Boss, the repo has since transferred to Bilibili's GitHub org. `Bilibili` `Python` `EN` ![Stars](https://img.shields.io/github/stars/bilibili/GPT-SoVITS?style=flat-square)
 - [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) - General-purpose open-source AI agent framework from the MetaGPT team — plans and executes multi-step browsing, coding, and file-operation tasks from natural-language instructions. `Python` `EN` ![Stars](https://img.shields.io/github/stars/FoundationAgents/OpenManus?style=flat-square)
@@ -227,6 +228,7 @@ _Battle-tested libraries and diagnostic tools from Alibaba, Dromara, and DiDi �
 - [alibaba/arthas](https://github.com/alibaba/arthas) - Java diagnostic tool for production — inspect class loading, trace method execution, monitor JVM metrics, and hot-swap code without restarting. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/arthas?style=flat-square)
 - [alibaba/nacos](https://github.com/alibaba/nacos) - Dynamic service discovery, configuration management, and service management platform for building cloud-native applications. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/nacos?style=flat-square)
 - [subframe7536/maple-font](https://github.com/subframe7536/maple-font) - Open-source monospace programming font with rounded corners, ligatures, and Nerd Font icons, tuned for a precise 2:1 Chinese-English character width ratio and fine-grained customization. `EN` ![Stars](https://img.shields.io/github/stars/subframe7536/maple-font?style=flat-square)
+- [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) - Open-source Chinese font derived from Fontworks' Klee One, filling out the full simplified/traditional character set for a clean, readable regular-script look in body text and UI. ![Stars](https://img.shields.io/github/stars/lxgw/LxgwWenKai?style=flat-square)
 - [chinabugotech/hutool](https://github.com/chinabugotech/hutool) - A comprehensive Java utility library — one dependency replacing dozens of common libraries (date/time, crypto, HTTP, IO, JSON, and more). `Java` `EN` ![Stars](https://img.shields.io/github/stars/chinabugotech/hutool?style=flat-square)
 - [alibaba/canal](https://github.com/alibaba/canal) - MySQL binlog incremental subscription & consumption — enables real-time data sync between MySQL and other datastores (ES, Redis, MQ). `Alibaba` `Java` ![Stars](https://img.shields.io/github/stars/alibaba/canal?style=flat-square)
 - [alibaba/druid](https://github.com/alibaba/druid) - The most feature-rich database connection pool for Java — built-in SQL monitoring, firewall, and performance analytics. `Alibaba` `Java` `EN` ![Stars](https://img.shields.io/github/stars/alibaba/druid?style=flat-square)
