@@ -39,7 +39,7 @@ Yet many of these projects remain invisible to international developers because 
 ## Contents
 
 **Learning**
-- [Learning & Education](#-learning--education) *(25)*
+- [Learning & Education](#-learning--education) *(28)*
 
 **AI**
 - [AI & Machine Learning](#-ai--machine-learning) *(66)*
@@ -91,6 +91,9 @@ _Comprehensive learning resources, interview preparation, and programming guides
 - [liyupi/sql-mother](https://github.com/liyupi/sql-mother) - Interactive, gamified SQL tutorial website — learn SQL from zero to advanced through coding challenges. `TypeScript` ![Stars](https://img.shields.io/github/stars/liyupi/sql-mother?style=flat-square)
 - [youngyangyang04/llm-master](https://github.com/youngyangyang04/llm-master) - Full-stack LLM engineering curriculum covering prompt engineering, RAG, agents, fine-tuning (SFT/RLHF/DPO/LoRA), Transformer internals, and production deployment, with 150+ tutorials and interview prep. ![Stars](https://img.shields.io/github/stars/youngyangyang04/llm-master?style=flat-square)
 - [IAAR-Shanghai/Awesome-AI-Memory](https://github.com/IAAR-Shanghai/Awesome-AI-Memory) - Continuously updated knowledge base on AI memory for LLMs and agents — curates 1,300+ papers and 100+ open-source projects on long-term/episodic/semantic memory, retrieval, and memory-native system design. ![Stars](https://img.shields.io/github/stars/IAAR-Shanghai/Awesome-AI-Memory?style=flat-square)
+- [doocs/leetcode](https://github.com/doocs/leetcode) - LeetCode solutions in Java, Python, C++, Go, TypeScript, and Rust, grouped by topic (algorithms, data structures, search, dynamic programming, graph theory), plus walkthroughs for two classic Chinese interview-prep books. ![Stars](https://img.shields.io/github/stars/doocs/leetcode?style=flat-square)
+- [Infrasys-AI/AIInfra](https://github.com/Infrasys-AI/AIInfra) - Open-source course on AI infrastructure, covering chips and hardware up through the software stack for large-model training and inference — course modules, hands-on notebooks (Flash Attention, ZeRO, Megatron-style parallelism, FP8, GRPO/DPO/PPO), and companion videos/slides. ![Stars](https://img.shields.io/github/stars/Infrasys-AI/AIInfra?style=flat-square)
+- [YSGStudyHards/DotNetGuide](https://github.com/YSGStudyHards/DotNetGuide) - Curated C#/.NET/.NET Core knowledge base — learning roadmaps, project practice, interview questions, books, videos, and developer tools for the .NET ecosystem. `C#` ![Stars](https://img.shields.io/github/stars/YSGStudyHards/DotNetGuide?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
