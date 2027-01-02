@@ -371,6 +371,7 @@ _Infrastructure monitoring and operations tools._
 - [chaosblade-io/chaosblade](https://github.com/chaosblade-io/chaosblade) - Chaos engineering toolkit for injecting controlled faults — CPU, memory, network, disk, and process faults, plus container/Kubernetes pod and node failures — to test system resilience. Originated inside Alibaba. `Alibaba` `EN` ![Stars](https://img.shields.io/github/stars/chaosblade-io/chaosblade?style=flat-square)
 - [a597873885/webfunny_monitor](https://github.com/a597873885/webfunny_monitor) - All-in-one observability system combining frontend RUM, backend APM, and business event tracking behind a single no-code probe, with OpenTelemetry support, error/performance analysis, and session replay for pinpointing user issues. `JavaScript` ![Stars](https://img.shields.io/github/stars/a597873885/webfunny_monitor?style=flat-square)
 - [tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud) - Comprehensive Linux monitoring: hardware, CPU, memory, disk I/O, GPU, Docker, Kubernetes, network traffic, processes, and log monitoring with alerting. `Java` ![Stars](https://img.shields.io/github/stars/tianshiyeben/wgcloud?style=flat-square)
+- [feiyu563/PrometheusAlert](https://github.com/feiyu563/PrometheusAlert) - Alert-forwarding hub that receives notifications from Prometheus, Zabbix, Grafana, and Graylog and relays them to DingTalk, WeChat, and Chinese cloud SMS/voice-call gateways. `JavaScript` ![Stars](https://img.shields.io/github/stars/feiyu563/PrometheusAlert?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
@@ -421,6 +422,7 @@ _Related: [Full-Stack Systems & Admin Panels](#-full-stack-systems--admin-panels
 - [eleme/morjs](https://github.com/eleme/morjs) - Extensible build framework from Eleme (Alibaba) that compiles a single WeChat or Alipay mini program source into Baidu, ByteDance, QQ, Kuaishou, Taobao, and DingTalk mini programs, plus web apps. `Eleme` `TypeScript` ![Stars](https://img.shields.io/github/stars/eleme/morjs?style=flat-square)
 - [ArtisanCloud/PowerWeChat](https://github.com/ArtisanCloud/PowerWeChat) - WeChat SDK for Go covering mini programs, WeChat Pay, WeCom (enterprise WeChat), and official accounts behind one consistent API. `Go` ![Stars](https://img.shields.io/github/stars/ArtisanCloud/PowerWeChat?style=flat-square)
 - [Tencent/tdesign-miniprogram](https://github.com/Tencent/tdesign-miniprogram) - Official TDesign UI component library for WeChat Mini Programs and uni-app from Tencent's design team — the same TDesign language used across Tencent's web and app products. `Tencent` `Vue` ![Stars](https://img.shields.io/github/stars/Tencent/tdesign-miniprogram?style=flat-square)
+- [taroify/taroify](https://github.com/taroify/taroify) - Mobile component library for the Taro framework, sharing the same visual spec and API surface as the popular Vant library so teams can bring Vant-style components into WeChat/Alipay/ByteDance mini programs. `TypeScript` ![Stars](https://img.shields.io/github/stars/taroify/taroify?style=flat-square)
 
 **[⬆ back to top](#contents)**
 
